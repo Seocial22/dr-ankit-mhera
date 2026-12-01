@@ -1,3 +1,4 @@
+
 import fs from "fs";
 import path from "path";
 import Link from "next/link";
@@ -96,6 +97,18 @@ export async function generateMetadata({ params }) {
 // Custom blog content renderer component
 function BlogContent({ content }) {
   const customStyles = `
+    /* H1 FIX: Restore visible heading styling */
+    .blog-content h1 {
+      display: block;
+      font-size: 2.25rem;
+      font-weight: 700;
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      color: #B97E63;
+      font-family: serif;
+      line-height: 1.2;
+    }
+
     .blog-content h2 {
       font-size: 1.875rem;
       font-weight: 700;
@@ -289,8 +302,6 @@ export default async function SingleBlogPage({ params }) {
             </div>
           )}
 
-
-
           <BlogContent content={blog.content} />
           <div>
             <Link
@@ -298,7 +309,8 @@ export default async function SingleBlogPage({ params }) {
               className="bg-[#FAF2F0]  border-[#BF7F62] border hover:text-white  hover:bg-[#BF7F62]  font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg"
             >
               Book an Consultation
-            </Link></div>
+            </Link>
+          </div>
           <div className="mt-10 pt-6 border-t border-blue-100">
             <Link
               href="/blogs"
