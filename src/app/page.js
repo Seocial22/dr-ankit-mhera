@@ -270,12 +270,7 @@ export default function Home() {
           __html: JSON.stringify(structuredData),
         }}
       />
-      <HeroSection slides={slides} />
       <AboutDoctorSection />
-      <AboutDoctor />
-      <ExpertCards />
-      <DermatologyBenefits />
-      <WhyChooseSection />
       <PatientReviews />
       <GallerySection />
 
