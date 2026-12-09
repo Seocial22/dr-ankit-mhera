@@ -1,6 +1,10 @@
 import AboutDoctor from "@/components/AboutDoctor";
 import AboutDoctorSection from "@/components/AboutDoctorSection";
-import PatientReviews from "@/components/PatientReviews";
+import dynamic from "next/dynamic";
+import HeroSection from "@/components/HeroSection";
+const ExpertCards = dynamic(() => import("@/components/ExpertCards"));
+const DermatologyBenefits = dynamic(() => import("@/components/DermatologyBenefits"));
+const WhyChooseSection = dynamic(() => import("@/components/WhyChooseSection"));
 
 export const metadata = {
   title: "About - Best dermatology clinic in Ajmer | Dr. Ankit Mehra",
