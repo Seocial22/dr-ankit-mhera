@@ -67,9 +67,13 @@ export const metadata = {
 export default function About() {
   return (
     <>
+      <HeroSection slides={slides} />
       <AboutDoctorSection />
       <AboutDoctor />
-      <PatientReviews />
+      <ExpertCards />
+      <DermatologyBenefits />
+      <WhyChooseSection />
+
     </>
   );
 }
