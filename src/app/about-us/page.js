@@ -1,7 +1,9 @@
+
 import AboutDoctor from "@/components/AboutDoctor";
 import AboutDoctorSection from "@/components/AboutDoctorSection";
 import dynamic from "next/dynamic";
 import HeroSection from "@/components/HeroSection";
+
 const ExpertCards = dynamic(() => import("@/components/ExpertCards"));
 const DermatologyBenefits = dynamic(() => import("@/components/DermatologyBenefits"));
 const WhyChooseSection = dynamic(() => import("@/components/WhyChooseSection"));
@@ -68,6 +70,26 @@ export const metadata = {
   },
 };
 
+// Hero slides copied from the homepage
+const slides = [
+  {
+    id: 1,
+    image: "/images/home/woman-beauty-clinic-face-treatment-scaled.webp",
+  },
+  {
+    id: 2,
+    image: "/images/home/doctor-performing-laser-hair-removal-patient-skin-scaled.webp",
+  },
+  {
+    id: 3,
+    image: "/images/home/person-dealing-with-rosacea-scaled.webp",
+  },
+  {
+    id: 4,
+    image: "/images/blogs/head-leaning.webp",
+  },
+];
+
 export default function About() {
   return (
     <>
@@ -77,7 +99,6 @@ export default function About() {
       <ExpertCards />
       <DermatologyBenefits />
       <WhyChooseSection />
-
     </>
   );
 }
