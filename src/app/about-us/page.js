@@ -96,7 +96,7 @@ export default function About() {
       <HeroSection slides={slides} />
 
       {/* 2. Doctor Introduction */}
-      <AboutDoctorSection />
+      
       <AboutDoctor />
 
       {/* 3. Why Choose Dr. Ankit Mehra */}
