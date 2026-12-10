@@ -5,16 +5,15 @@ import dynamic from "next/dynamic";
 import HeroSection from "@/components/HeroSection";
 
 const ExpertCards = dynamic(() => import("@/components/ExpertCards"));
-const DermatologyBenefits = dynamic(() => import("@/components/DermatologyBenefits"));
 const WhyChooseSection = dynamic(() => import("@/components/WhyChooseSection"));
 
 export const metadata = {
-  title: "About - Best dermatology clinic in Ajmer | Dr. Ankit Mehra",
+  title: "About | Dr. Ankit Mehra - Dermatology Clinic Ajmer",
   description:
     "Learn about Dr. Ankit Mehra's expertise, team, and advanced treatments. Committed to providing exceptional care for your skin and hair.",
   keywords: [
     "dermatology clinic Ajmer",
-    "best skin specialist Ajmer",
+    "skin specialist Ajmer",
     "Dr. Ankit Mehra",
     "cosmetic treatments Ajmer",
     "hair fall treatment Ajmer",
@@ -22,7 +21,7 @@ export const metadata = {
     "advanced dermatology services Ajmer",
   ],
   openGraph: {
-    title: "About - Best dermatology clinic in Ajmer | Dr. Ankit Mehra",
+    title: "About | Dr. Ankit Mehra - Dermatology Clinic Ajmer",
     description:
       "Learn about Dr. Ankit Mehra's expertise, team, and advanced treatments. Committed to providing exceptional care for your skin and hair.",
     images: [
@@ -42,7 +41,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About - Best dermatology clinic in Ajmer | Dr. Ankit Mehra",
+    title: "About | Dr. Ankit Mehra - Dermatology Clinic Ajmer",
     description:
       "Learn about Dr. Ankit Mehra's expertise, team, and advanced treatments. Committed to providing exceptional care for your skin and hair.",
     images: [
@@ -70,7 +69,7 @@ export const metadata = {
   },
 };
 
-// Hero slides copied from the homepage
+// Hero slides for About Us banner
 const slides = [
   {
     id: 1,
@@ -93,12 +92,18 @@ const slides = [
 export default function About() {
   return (
     <>
+      {/* 1. About Us Banner */}
       <HeroSection slides={slides} />
+
+      {/* 2. Doctor Introduction */}
       <AboutDoctorSection />
       <AboutDoctor />
-      <ExpertCards />
-      <DermatologyBenefits />
+
+      {/* 3. Why Choose Dr. Ankit Mehra */}
       <WhyChooseSection />
+
+      {/* 4. Our Expert Care Team */}
+      <ExpertCards />
     </>
   );
-}
+    }
