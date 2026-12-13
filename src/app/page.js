@@ -271,8 +271,8 @@ export default function Home() {
         }}
       />
       <AboutDoctorSection />
-        <AboutDoctor />
-        <DermatologyBenefits />
+      <AboutDoctor />
+      <DermatologyBenefits />
       <PatientReviews />
      // <GallerySection />
 
