@@ -94,14 +94,8 @@ export default function About() {
     <>
       {/* 1. About Us Banner */}
       <HeroSection slides={slides} />
-
-      {/* 2. Doctor Introduction */}
-      
-      <AboutDoctor />
-
       {/* 3. Why Choose Dr. Ankit Mehra */}
       <WhyChooseSection />
-
       {/* 4. Our Expert Care Team */}
       <ExpertCards />
     </>
